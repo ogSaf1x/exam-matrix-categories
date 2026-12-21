@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Категория</title></head>
+<body>
+  <h1>{% if category %}Изменить{% else %}Добавить{% endif %} категорию</h1>
+  <form method="post">
+    {{ form.as_p }}
+    <button type="submit">Сохранить</button>
+  </form>
+  <a href="{% url 'category_list' %}">Отмена</a>
+</body>
+</html>

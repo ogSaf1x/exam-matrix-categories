@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Удаление категории</title></head>
+<body>
+  <h1>Удалить «{{ category.name }}»?</h1>
+  <form method="post"><button type="submit">Удалить</button></form>
+  <a href="{% url 'category_detail' category.pk %}">Отмена</a>
+</body>
+</html>
